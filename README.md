@@ -1,16 +1,24 @@
-## Hi there 👋
+## 👋 Hi，我是zihui
 
-<!--
-**zihui2005/zihui2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+西南石油大学 · 人工智能 · 2027届
 
-Here are some ideas to get you started:
+平时捣鼓AI Agent和LLM应用，偶尔打打数模比赛。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 🛠️ 最近在用的东西
+
+Python / PyTorch / LangChain / Docker / Redis
+
+
+## 🧩 放几个做过的东西
+
+**钉钉AI智能助手** — LangChain Tool Calling搓了一个钉钉机器人，3个模块29个功能，Redis扛会话记忆。
+
+**多智能体代码生成平台** — 四个Agent（PM/架构师/项目经理/工程师）协作写代码，比赛拿了个省二等奖。
+
+更多代码正在整理上传…
+
+
+## 📫 找我
+
+[2723557836@qq.com](mailto:2723557836@qq.com)
