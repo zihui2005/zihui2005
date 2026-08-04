@@ -14,7 +14,7 @@ Python / PyTorch / LangChain / Docker / Redis
 
 **钉钉AI智能助手** — LangChain Tool Calling搓了一个钉钉机器人，3个模块29个功能，Redis扛会话记忆。
 
-**多智能体代码生成平台** — 四个Agent（PM/架构师/项目经理/工程师）协作写代码，比赛拿了个省二等奖。
+**多智能体代码生成平台** — 四个Agent（PM/架构师/项目经理/工程师）协作写代码，拿了个计设省二。
 
 更多代码正在整理上传…
 
